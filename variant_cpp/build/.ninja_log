@@ -1,0 +1,7 @@
+# ninja log v7
+1	58	1797831537001922133	CMakeFiles/NetworkMux.dir/src/main.cpp.o.ddi	db88c4db30b9887b
+58	63	1797831537059163260	CMakeFiles/NetworkMux.dir/CXX.dd	27b00aab0a1a88ae
+58	63	1797831537059163260	CMakeFiles/NetworkMux.dir/CXXModules.json	27b00aab0a1a88ae
+58	63	1797831537059163260	CMakeFiles/NetworkMux.dir/src/main.cpp.o.modmap	27b00aab0a1a88ae
+63	667	1797831537064942675	CMakeFiles/NetworkMux.dir/src/main.cpp.o	c3ca3be54488a7e6
+667	696	1797831537669360358	NetworkMux	2cb810b1b8e3e3ad

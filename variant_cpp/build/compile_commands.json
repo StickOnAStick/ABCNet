@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/nick/Projects/NetworkSwitch/build",
+  "command": "/usr/bin/g++ -g -std=gnu++26 -fmodules-ts -fmodule-mapper=CMakeFiles/NetworkMux.dir/src/main.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/NetworkMux.dir/src/main.cpp.o -c /home/nick/Projects/NetworkSwitch/src/main.cpp",
+  "file": "/home/nick/Projects/NetworkSwitch/src/main.cpp",
+  "output": "/home/nick/Projects/NetworkSwitch/build/CMakeFiles/NetworkMux.dir/src/main.cpp.o"
+}
+]
